@@ -12,6 +12,7 @@ export interface Activity {
 export const REWARD = "Free pick: one holiday wish, granted";
 
 export const activities: Activity[] = [
+  { id: "pasta", emoji: "🍝", label: "Try the new pasta recipe" },
   { id: "ornaments", emoji: "🎄", label: "Put ornaments on the tree" },
   { id: "meal", emoji: "🍲", label: "Special Christmas home-cooked meal" },
   { id: "stairs", emoji: "🎨", label: "Paint the stairs" },
